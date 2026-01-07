@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<title>भोळे भरित सेंटर</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+*{box-sizing:border-box;}
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins', Arial, sans-serif;
+    background:#fff4dc;
+}
+
+h1{
+    
+    margin:0;
+    color:white;
+    font-size:30px;
+    text-align:center;
+    background:linear-gradient(135deg,#7b0000,#b30000);
+    
+}
+.header{
+    position:sticky;
+    top:0;
+    z-index:999;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,#7b0000,#b30000);
+    padding:10px 15px;
+    }
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:18px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#fff;
+    border-radius:14px;
+    box-shadow:0 8px 18px rgba(0,0,0,0.15);
+    overflow:hidden;
+}
+
+.card h2{
+    background:#9b0000;
+    color:white;
+    margin:0;
+    padding:12px;
+    text-align:center;
+    font-size:20px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#ffe2c2;
+    padding:8px;
+    font-size:14px;
+    border-bottom:2px solid #e0b68c;
+}
+
+td{
+    padding:8px 10px;
+    border-bottom:1px dashed #ccc;
+    font-size:15px;
+}
+
+.price{
+    text-align:right;
+    font-weight:600;
+}
+
+.note{
+    text-align:center;
+    margin:25px 10px;
+    color:#555;
+    font-size:14px;
+}
+.header img{
+    position:relative;
+    left:15px;
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    background:#fff;
+    padding:5px;
+    object-fit:cover;
+    box-shadow:0 4px 12px rgba(0,0,0,0.45);
+}
+</style>
+</head>
+
+<body>
+    <!-- HEADER WITH LOGO -->
+<div class="header">
+    <img src="./logo.jpeg" alt="Bhola Bharit Center Logo">
+    
+</div>
+   <h1>भोळे भरित सेंटर</h1>
+
+
+<div class="container">
+<div class="grid">
+
+<!-- 1. ROTI -->
+<div class="card">
+<h2>रोटी</h2>
+<table>
+<tr><td>पोळी</td><td class="price">07</td></tr>
+<tr><td>साधा तेल पराठा</td><td class="price">30</td></tr>
+<tr><td>आलू पराठा</td><td class="price">40</td></tr>
+<tr><td>गोभी पराठा</td><td class="price">40</td></tr>
+<tr><td>मसाला पराठा</td><td class="price">40</td></tr>
+<tr><td>साधी पुरी</td><td class="price">07</td></tr>
+<tr><td>कळणा पुरी</td><td class="price">07</td></tr>
+<tr><td>कळणा भाकर</td><td class="price">15</td></tr>
+<tr><td>बाजरी भाकर</td><td class="price">15</td></tr>
+</table>
+</div>
+
+<!-- 2. ASSAL KHANDESHI -->
+<div class="card">
+<h2>अस्सल खानदेशी</h2>
+<table>
+<tr><th>पदार्थ</th><th>फुल प्लेट</th><th>हाफ प्लेट</th></tr>
+<tr><td>वरण बट्टी व वांग्याची भाजी</td><td class="price">140</td><td class="price">80</td></tr>
+<tr><td>बट्टी</td><td class="price">80</td><td class="price">40</td></tr>
+<tr><td>वरण</td><td class="price">50</td><td class="price">30</td></tr>
+<tr><td>वांग्याची भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>भरीत</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>शेव भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>पटोळ्याची मसाला भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>फौजदारी डाळ</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>उडीद डाळ</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>ठेचा</td><td class="price">40</td><td class="price">20</td></tr>
+<tr><td>शेंगदाणा चटणी</td><td class="price">50</td><td class="price">30</td></tr>
+<tr><td>आमसूल कढी</td><td class="price">30</td><td class="price"></td></tr>
+<tr><td>बेसन</td><td class="price">30</td><td class="price"></td></tr>
+<tr><td>स्पेशल शेव भाजी</td><td class="price">80</td><td class="price"></td></tr>
+<tr><td>टमाटा शेव भाजी</td><td class="price">120</td><td class="price"></td></tr>
+<tr><td>लटपट शेव भाजी</td><td class="price">100</td><td class="price"></td></tr>
+</table>
+</div>
+
+<!-- 3. PANEER SPECIAL -->
+<div class="card">
+<h2>पनीर स्पेशल</h2>
+<table>
+<tr><td>पनीर मसाला</td><td class="price">140</td></tr>
+<tr><td>पालक पनीर</td><td class="price">130</td></tr>
+<tr><td>पनीर बटर मसाला</td><td class="price">150</td></tr>
+<tr><td>पनीर मटर मसाला</td><td class="price">150</td></tr>
+<tr><td>काजू पनीर</td><td class="price">150</td></tr>
+<tr><td>पनीर भुर्जी</td><td class="price">200</td></tr>
+<tr><td>पनीर भुर्जी कढी</td><td class="price">130</td></tr>
+<tr><td>पनीर टिक्का मसाला</td><td class="price">170</td></tr>
+<tr><td>मलाई कोप्ता</td><td class="price">180</td></tr>
+<tr><td>शाही पनीर</td><td class="price">100</td></tr>
+<tr><td>काजूकारी</td><td class="price">130</td></tr>
+<tr><td>स्वीट काजूकारी</td><td class="price">130</td></tr>
+</table>
+</div>
+
+<!-- 4. INDIAN DISH -->
+<div class="card">
+<h2>इंडियन डिश (खानदेशी)</h2>
+<table>
+<tr><td>आलू गोभी</td><td class="price">80</td></tr>
+<tr><td>आलू गोभी फ्राय</td><td class="price">100</td></tr>
+<tr><td>आलू मटर</td><td class="price">90</td></tr>
+<tr><td>बैंगन मसाला</td><td class="price">80</td></tr>
+<tr><td>भेंडी मसाला</td><td class="price">80</td></tr>
+<tr><td>भेंडी फ्राय</td><td class="price">100</td></tr>
+<tr><td>सोयाबीन मसाला</td><td class="price">80</td></tr>
+<tr><td>मटकी मसाला</td><td class="price">80</td></tr>
+<tr><td>मटकी फ्राय</td><td class="price">90</td></tr>
+<tr><td>दाल तडका</td><td class="price">90</td></tr>
+<tr><td>दाल फ्राय</td><td class="price">80</td></tr>
+<tr><td>व्हेज कोल्हापुरी</td><td class="price">120</td></tr>
+<tr><td>मिक्स व्हेज</td><td class="price">100</td></tr>
+<tr><td>दाल मखनी</td><td class="price">100</td></tr>
+<tr><td>मिरची फ्राय</td><td class="price">60</td></tr>
+</table>
+</div>
+
+<!-- 5. HIRVI BHAJI -->
+<div class="card">
+<h2>खानदेशी हिरवी भाजी (डाळ घालून)</h2>
+<table>
+<tr><th>भाजी</th><th>फुल प्लेट</th><th>हाफ प्लेट</th></tr>
+<tr><td>मेथीची भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>वांग्याची भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>डाळ गंडोरी</td><td class="price">80</td><td class="price">50</td></tr>
+tr><td>उडदाची दाल हिरवी भाजी</td><td class="price">80</td><td class="price">50</td></tr>
+</table>
+</div>
+
+<!-- 6. KHANDESHI SPECIAL -->
+<div class="card">
+<h2>खानदेशी स्पेशल</h2>
+<table>
+<tr><td>वरणबट्टी व वांग्याची भाजी (फुल)</td><td class="price">140</td></tr>
+<tr><td>वरणबट्टी व वांग्याची भाजी (हाफ)</td><td class="price">80</td></tr>
+<tr><td>वांग्याचे भरित – 1 किलो</td><td class="price">300</td></tr>
+</table>
+</div>
+
+<!-- 7. PAPAD -->
+<div class="card">
+<h2>स्पेशल पापड प्लेट</h2>
+<table>
+<tr><td>उडीद पापड रोस्ट</td><td class="price">20</td></tr>
+<tr><td>उडीद पापड फ्राय</td><td class="price">20</td></tr>
+<tr><td>नागली पापड फ्राय</td><td class="price">20</td></tr>
+<tr><td>बिबडा पापड फ्राय</td><td class="price">20</td></tr>
+<tr><td>उडीद मसाला पापड</td><td class="price">25</td></tr>
+<tr><td>नागली मसाला पापड</td><td class="price">25</td></tr>
+<tr><td>बिबडा फ्राय, मसाला पापड</td><td class="price">25</td></tr>
+</table>
+</div>
+
+<!-- 8. RICE -->
+<div class="card">
+<h2>राईस</h2>
+<table>
+<tr><th>प्रकार</th><th>फुल</th><th>हाफ</th></tr>
+<tr><td>प्लेन राईस</td><td class="price">60</td><td class="price">40</td></tr>
+<tr><td>जिरा राईस</td><td class="price">80</td><td class="price">50</td></tr>
+<tr><td>खिचडी</td><td class="price">100</td><td class="price">60</td></tr>
+<tr><td>बटर खिचड़ी</td><td class="price">110</td><td class="price">70</td></tr>
+<tr><td>तड़का खिचड़ी</td><td class="price">120</td><td class="price">80</td></tr>
+<tr><td>मसाला राइस</td><td class="price">110</td><td class="price"></td></tr>
+<tr><td>वेज पुलाव</td><td class="price">120</td><td class="price"></td></tr>
+<tr><td>दाल भात</td><td class="price">80</td><td class="price">50</td></tr>
+</table>
+</div>
+
+<!-- 9. CHINESE -->
+<div class="card">
+<h2>डेज चायनीज</h2>
+<table>
+<tr><td>सोयाबीन चिली</td><td class="price">80</td></tr>
+<tr><td>पनीर चिली</td><td class="price">170</td></tr>
+<tr><td>चना चिली</td><td class="price">90</td></tr>
+<tr><td>वेज मंचूरियन</td><td class="price">110</td></tr>
+<tr><td>वेज फ्राइ राइस</td><td class="price">100</td></tr>
+<tr><td>वेज नूडल्स</td><td class="price">100</td></tr>
+<tr><td>शेजवान राइस</td><td class="price">100</td></tr>
+<tr><td>शेजवान नूडल्स</td><td class="price">100</td></tr>
+<tr><td>शेजवान पनीर चिली</td><td class="price">150</td></tr>
+<tr><td>वेज मंचूरियन राइस</td><td class="price">140</td></tr>
+<tr><td>मशरूम चिली</td><td class="price">170</td></tr>
+</table>
+</div>
+
+<!-- 10. SWEETS -->
+<div class="card">
+<h2>स्वीट्स</h2>
+<table>
+<tr><td>गुलाब जामुन</td><td class="price">50</td></tr>
+<tr><td>मठ्ठा</td><td class="price">20</td></tr>
+<tr><td>श्रीखंड</td><td class="price">30</td></tr>
+</table>
+</div>
+
+</div>
+</div>
+
+<p class="note">© 2026 भोळे भरित सेंटर – अस्सल खानदेशी चव</p>
+
+</body>
+</html>
